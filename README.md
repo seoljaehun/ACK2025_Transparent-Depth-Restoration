@@ -258,4 +258,4 @@ ACK2025_Transparent-Depth-Restoration/
 
 ## References
 
-- [Full reference list](Reference/참고문헌)
+- [Full reference list](Reference/reference)
